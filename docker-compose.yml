@@ -3,6 +3,7 @@ name: garden-tracker        # fixed project name, so the data volume doesn't dep
 services:
   garden-tracker:
     build: .
+    pull_policy: build       # always build locally; never try to pull this image from Docker Hub
     image: garden-tracker:latest
     container_name: garden-tracker
     restart: unless-stopped

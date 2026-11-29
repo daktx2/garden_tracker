@@ -70,7 +70,7 @@ Portainer's web editor can't build an image from local files, so pick one of the
 ### Option B: Fully managed by Portainer
 1. Build the image once on the server: `docker build -t garden-tracker:latest /opt/garden-tracker`.
    You can also use Portainer → **Images → Build a new image** and upload this folder as a `.tar`.
-2. In Portainer → **Stacks → Add stack**, paste the contents of `docker-compose.yml` and **delete the `build: .` line**.
+2. In Portainer → **Stacks → Add stack**, paste the contents of `docker-compose.yml` and **delete the `build: .` and `pull_policy: build` lines**.
 3. Deploy.
 
 ### Option C: From a Git repo
